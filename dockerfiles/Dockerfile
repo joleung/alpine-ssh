@@ -1,6 +1,6 @@
-FROM alpine:3.20
+FROM alpine:3.22
 
-RUN apk update && apk upgrade && apk add openssh-client bash
+RUN apk update && apk upgrade && apk add openssh-client bash zip
 
 ADD cloudflared-linux-arm64 /usr/bin/cloudflared
 
